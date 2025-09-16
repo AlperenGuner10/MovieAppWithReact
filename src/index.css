@@ -1,0 +1,13 @@
+.movie{
+    cursor: pointer;
+}
+
+.movie:hover{
+    border: 1px solid blue;
+
+}
+
+.selected-movie{
+ background-color: crimson;
+ color: white;  
+}
